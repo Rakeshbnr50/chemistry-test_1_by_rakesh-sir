@@ -1,0 +1,1604 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BABA COACHING BY RAKESH SIR — कक्षा 12 रसायन विज्ञान ऑनलाइन MCQ परीक्षा</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Noto Sans Devanagari', 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #f1f5f9;
+      color: #0f172a;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .option-card {
+      transition: all 0.16s ease;
+    }
+    .option-card:hover:not(.selected-opt) {
+      border-color: #6366f1;
+      background-color: #f5f3ff;
+    }
+    .option-card.selected-opt {
+      border-color: #4f46e5;
+      background-color: #eef2ff;
+      box-shadow: 0 0 0 1px #4f46e5;
+    }
+    .palette-btn {
+      transition: transform 0.12s ease, background-color 0.15s ease;
+    }
+    .palette-btn:active {
+      transform: scale(0.94);
+    }
+    .current-q-ring {
+      box-shadow: 0 0 0 2.5px #1d4ed8, 0 0 0 4.5px #bfdbfe;
+      font-weight: 700;
+    }
+    @keyframes pulse-urgent {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.65; }
+    }
+    .timer-urgent {
+      animation: pulse-urgent 1s infinite;
+    }
+    .chem-formula sub, .chem-formula sup {
+      font-size: 72%;
+      line-height: 0;
+      position: relative;
+      vertical-align: baseline;
+    }
+    .chem-formula sup { top: -0.42em; }
+    .chem-formula sub { bottom: -0.22em; }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #fff !important; }
+      .print-shadow-none { box-shadow: none !important; border: 1px solid #cbd5e1 !important; }
+    }
+    /* Custom scrollbar for palette */
+    .thin-scroll::-webkit-scrollbar {
+      width: 6px;
+    }
+    .thin-scroll::-webkit-scrollbar-thumb {
+      background-color: #cbd5e1;
+      border-radius: 3px;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden bg-slate-900 text-white text-sm font-medium px-4 py-2.5 rounded-xl shadow-xl transition-all duration-200 max-w-xs sm:max-w-md text-center no-print">
+  </div>
+
+  <!-- ========================================== -->
+  <!-- VIEW 1: START / REGISTRATION SCREEN        -->
+  <!-- ========================================== -->
+  <div id="start-view" class="flex-1 flex flex-col">
+    <!-- Top Brand Header -->
+    <header class="bg-gradient-to-r from-indigo-900 via-indigo-800 to-blue-800 text-white shadow-md">
+      <div class="max-w-5xl mx-auto px-4 py-5 flex items-center gap-3.5">
+        <div class="w-11 h-11 rounded-xl bg-white/15 backdrop-blur flex items-center justify-center shrink-0 border border-white/20">
+          <svg class="w-6 h-6 text-indigo-100" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 3h6m-5 0v5.5L4.5 18a2 2 0 001.7 3h11.6a2 2 0 001.7-3L14 8.5V3m-5 11h6"/>
+          </svg>
+        </div>
+        <div>
+          <p class="text-xs uppercase tracking-wider text-amber-200 font-bold tracking-wide">BABA COACHING BY RAKESH SIR</p>
+          <h1 class="text-lg sm:text-2xl font-bold leading-snug">कक्षा 12 रसायन विज्ञान — ऑनलाइन MCQ परीक्षा (BSEB)</h1>
+        </div>
+      </div>
+    </header>
+
+    <main class="max-w-5xl w-full mx-auto px-4 py-6 sm:py-8 flex-1">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+        <!-- Left: Assessment Overview & Form -->
+        <div class="lg:col-span-7 bg-white rounded-2xl shadow-sm border border-slate-200 p-5 sm:p-7">
+          <div class="flex flex-wrap gap-2 mb-5">
+            <span class="inline-flex items-center gap-1.5 text-xs font-semibold bg-indigo-50 text-indigo-700 border border-indigo-200 px-2.5 py-1 rounded-full">
+              ठोस अवस्था (17 प्रश्न)
+            </span>
+            <span class="inline-flex items-center gap-1.5 text-xs font-semibold bg-teal-50 text-teal-700 border border-teal-200 px-2.5 py-1 rounded-full">
+              विलयन (17 प्रश्न)
+            </span>
+            <span class="inline-flex items-center gap-1.5 text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200 px-2.5 py-1 rounded-full">
+              वैद्युत रसायन (16 प्रश्न)
+            </span>
+          </div>
+
+          <h2 class="text-lg sm:text-xl font-bold text-slate-900 mb-1">परीक्षार्थी विवरण एवं परीक्षा सेटिंग्स</h2>
+          <p class="text-sm text-slate-500 mb-5">कृपया परीक्षा प्रारंभ करने से पहले अपना नाम और 10 अंकों का मोबाइल नंबर दर्ज करें।</p>
+
+          <form id="start-form" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="student-name" class="block text-sm font-semibold text-slate-700 mb-1.5">छात्र/छात्रा का नाम <span class="text-rose-500">*</span></label>
+                <input id="student-name" type="text" required placeholder="उदाहरण: राहुल कुमार" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition">
+              </div>
+              <div>
+                <label for="student-mobile" class="block text-sm font-semibold text-slate-700 mb-1.5">मोबाइल नंबर (10 अंक) <span class="text-rose-500">*</span></label>
+                <input id="student-mobile" type="tel" inputmode="numeric" maxlength="10" pattern="[0-9]{10}" required placeholder="उदाहरण: 9876543210" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition">
+              </div>
+            </div>
+
+            <div>
+              <label for="student-section" class="block text-sm font-semibold text-slate-700 mb-1.5">विद्यालय / बैच / सेक्शन (वैकल्पिक)</label>
+              <input id="student-section" type="text" placeholder="उदाहरण: कक्षा 12 - विज्ञान (सेक्शन A)" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition">
+            </div>
+
+            <div>
+              <label class="block text-sm font-semibold text-slate-700 mb-2">परीक्षा मोड चुनें</label>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5" id="mode-selector">
+                <button type="button" data-mode="all" class="mode-btn text-left p-3 rounded-xl border-2 border-indigo-600 bg-indigo-50/70 transition">
+                  <div class="font-bold text-sm text-indigo-900">पूर्ण परीक्षा (सभी 50 प्रश्न)</div>
+                  <div class="text-xs text-indigo-700 mt-0.5">तीनों अध्याय • 60 मिनट</div>
+                </button>
+                <button type="button" data-mode="solid" class="mode-btn text-left p-3 rounded-xl border border-slate-200 bg-white hover:border-indigo-300 transition">
+                  <div class="font-bold text-sm text-slate-800">केवल ठोस अवस्था</div>
+                  <div class="text-xs text-slate-500 mt-0.5">17 प्रश्न • 20 मिनट</div>
+                </button>
+                <button type="button" data-mode="solution" class="mode-btn text-left p-3 rounded-xl border border-slate-200 bg-white hover:border-indigo-300 transition">
+                  <div class="font-bold text-sm text-slate-800">केवल विलयन</div>
+                  <div class="text-xs text-slate-500 mt-0.5">17 प्रश्न • 20 मिनट</div>
+                </button>
+                <button type="button" data-mode="electro" class="mode-btn text-left p-3 rounded-xl border border-slate-200 bg-white hover:border-indigo-300 transition">
+                  <div class="font-bold text-sm text-slate-800">केवल वैद्युत रसायन</div>
+                  <div class="text-xs text-slate-500 mt-0.5">16 प्रश्न • 20 मिनट</div>
+                </button>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-x-6 gap-y-2 pt-1">
+              <label class="inline-flex items-center gap-2 text-sm text-slate-700 cursor-pointer select-none">
+                <input type="checkbox" id="shuffle-toggle" class="w-4 h-4 rounded text-indigo-600 focus:ring-indigo-500 border-slate-300">
+                <span>प्रश्नों का क्रम बदलें (Shuffle)</span>
+              </label>
+              <label class="inline-flex items-center gap-2 text-sm text-slate-700 cursor-pointer select-none">
+                <input type="checkbox" id="timer-toggle" checked class="w-4 h-4 rounded text-indigo-600 focus:ring-indigo-500 border-slate-300">
+                <span>टाइमर चालू रखें</span>
+              </label>
+            </div>
+
+            <div class="pt-3">
+              <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 text-white font-bold text-base shadow-sm hover:shadow transition flex items-center justify-center gap-2">
+                <span>परीक्षा शुरू करें</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                </svg>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Right: Rules & Key Stats -->
+        <div class="lg:col-span-5 space-y-4">
+          <div class="grid grid-cols-2 gap-3">
+            <div class="bg-white rounded-2xl border border-slate-200 p-4 text-center shadow-sm">
+              <div class="text-2xl font-bold text-indigo-700" id="preview-q-count">50</div>
+              <div class="text-xs font-medium text-slate-500 mt-0.5">कुल वस्तुनिष्ठ प्रश्न</div>
+            </div>
+            <div class="bg-white rounded-2xl border border-slate-200 p-4 text-center shadow-sm">
+              <div class="text-2xl font-bold text-emerald-700" id="preview-marks">50</div>
+              <div class="text-xs font-medium text-slate-500 mt-0.5">पूर्णांक (1 अंक/प्रश्न)</div>
+            </div>
+            <div class="bg-white rounded-2xl border border-slate-200 p-4 text-center shadow-sm">
+              <div class="text-2xl font-bold text-amber-600" id="preview-time">60 मि.</div>
+              <div class="text-xs font-medium text-slate-500 mt-0.5">निर्धारित समय</div>
+            </div>
+            <div class="bg-white rounded-2xl border border-slate-200 p-4 text-center shadow-sm">
+              <div class="text-2xl font-bold text-slate-800">0</div>
+              <div class="text-xs font-medium text-slate-500 mt-0.5">नकारात्मक अंकन</div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+            <h3 class="font-bold text-slate-900 text-sm mb-3 flex items-center gap-2">
+              <svg class="w-4 h-4 text-indigo-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+              महत्वपूर्ण निर्देश
+            </h3>
+            <ul class="space-y-2.5 text-sm text-slate-600">
+              <li class="flex gap-2">
+                <span class="text-indigo-600 font-bold">1.</span>
+                <span>प्रत्येक प्रश्न के चार विकल्प (A, B, C, D) हैं, जिनमें से केवल एक उत्तर सही है।</span>
+              </li>
+              <li class="flex gap-2">
+                <span class="text-indigo-600 font-bold">2.</span>
+                <span>गलत उत्तर के लिए कोई अंक नहीं काटा जाएगा (No Negative Marking)।</span>
+              </li>
+              <li class="flex gap-2">
+                <span class="text-indigo-600 font-bold">3.</span>
+                <span>किसी प्रश्न पर संदेह हो तो उसे <strong>"पुनर्विचार हेतु चिह्नित"</strong> कर बाद में देख सकते हैं।</span>
+              </li>
+              <li class="flex gap-2">
+                <span class="text-indigo-600 font-bold">4.</span>
+                <span>समय समाप्त होने पर परीक्षा स्वतः जमा (Auto-submit) हो जाएगी।</span>
+              </li>
+              <li class="flex gap-2">
+                <span class="text-indigo-600 font-bold">5.</span>
+                <span>परिणाम के बाद आप व्याख्या सहित सभी उत्तर देख सकते हैं तथा परिणाम कॉपी/CSV डाउनलोड कर शिक्षक को भेज सकते हैं।</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- ========================================== -->
+  <!-- VIEW 2: LIVE ASSESSMENT SCREEN             -->
+  <!-- ========================================== -->
+  <div id="exam-view" class="hidden flex-1 flex flex-col">
+    <!-- Sticky Top Bar -->
+    <header class="sticky top-0 z-30 bg-white border-b border-slate-200 shadow-sm">
+      <div class="max-w-6xl mx-auto px-3 sm:px-5 py-2.5 flex items-center justify-between gap-2">
+        <div class="min-w-0 flex items-center gap-2.5">
+          <div class="hidden sm:flex w-9 h-9 rounded-lg bg-indigo-100 text-indigo-700 items-center justify-center font-bold text-sm shrink-0">
+            12
+          </div>
+          <div class="min-w-0">
+            <div id="header-student-info" class="text-sm font-bold text-slate-900 truncate">छात्र</div>
+            <div id="header-progress-text" class="text-xs text-slate-500">0 / 50 हल किए गए</div>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+          <!-- Timer Pill -->
+          <div id="timer-box" class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 border border-slate-200 text-slate-800 font-mono font-bold text-sm sm:text-base">
+            <svg class="w-4 h-4 text-slate-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+            <span id="timer-display">60:00</span>
+          </div>
+
+          <!-- Mobile Palette Toggle -->
+          <button type="button" id="mobile-palette-btn" class="lg:hidden px-2.5 py-1.5 rounded-xl border border-slate-300 bg-white text-slate-700 text-xs font-semibold flex items-center gap-1">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+            <span>पैलेट</span>
+          </button>
+
+          <!-- Submit Button -->
+          <button type="button" id="open-submit-btn" class="px-3 sm:px-4 py-1.5 sm:py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold shadow-sm transition">
+            जमा करें
+          </button>
+        </div>
+      </div>
+      <!-- Thin Progress Bar -->
+      <div class="w-full h-1 bg-slate-100">
+        <div id="progress-bar-fill" class="h-full bg-indigo-600 transition-all duration-300" style="width: 0%;"></div>
+      </div>
+    </header>
+
+    <!-- Main Exam Grid -->
+    <main class="max-w-6xl w-full mx-auto px-3 sm:px-5 py-4 sm:py-6 flex-1 grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+
+      <!-- Question Card Area -->
+      <section class="lg:col-span-8 bg-white rounded-2xl border border-slate-200 shadow-sm flex flex-col overflow-hidden">
+        <!-- Card Meta Header -->
+        <div class="px-4 sm:px-6 py-3 bg-slate-50 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span id="q-number-badge" class="px-2.5 py-0.5 rounded-lg bg-indigo-600 text-white text-xs font-bold">प्रश्न 1 / 50</span>
+            <span id="q-chapter-badge" class="px-2.5 py-0.5 rounded-lg bg-indigo-100 text-indigo-800 text-xs font-semibold">ठोस अवस्था</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span id="q-review-indicator" class="hidden px-2 py-0.5 rounded-full bg-purple-100 text-purple-800 text-xs font-semibold">★ पुनर्विचार हेतु चिह्नित</span>
+            <span class="text-xs font-medium text-slate-500">1 अंक</span>
+          </div>
+        </div>
+
+        <!-- Question Body -->
+        <div class="p-4 sm:p-6 flex-1">
+          <h2 id="q-text" class="chem-formula text-base sm:text-xl font-bold text-slate-900 leading-relaxed mb-5 sm:mb-6"></h2>
+
+          <div id="options-container" class="space-y-3"></div>
+        </div>
+
+        <!-- Action Footer -->
+        <div class="px-4 sm:px-6 py-3.5 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-2.5">
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" id="mark-review-btn" class="px-3 py-2 rounded-xl border border-purple-300 bg-purple-50 hover:bg-purple-100 text-purple-800 text-xs sm:text-sm font-semibold transition">
+              पुनर्विचार हेतु चिह्नित
+            </button>
+            <button type="button" id="clear-resp-btn" class="px-3 py-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-700 text-xs sm:text-sm font-semibold transition">
+              उत्तर साफ़ करें
+            </button>
+          </div>
+          <div class="flex items-center gap-2 ml-auto">
+            <button type="button" id="prev-btn" class="px-3.5 sm:px-4 py-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 disabled:opacity-40 disabled:cursor-not-allowed text-slate-800 text-sm font-semibold transition">
+              ← पिछला
+            </button>
+            <button type="button" id="next-btn" class="px-4 sm:px-5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold shadow-sm transition">
+              अगला →
+            </button>
+          </div>
+        </div>
+        <div class="hidden sm:flex px-6 py-2 bg-white border-t border-slate-100 text-[11px] text-slate-400 justify-between">
+          <span>कीबोर्ड शॉर्टकट: विकल्प चुनने के लिए A / B / C / D दबाएं</span>
+          <span>प्रश्न बदलने के लिए ← / → दबाएं</span>
+        </div>
+      </section>
+
+      <!-- Desktop Palette Sidebar -->
+      <aside id="palette-panel" class="hidden lg:block lg:col-span-4 bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sticky top-20">
+        <div class="flex items-center justify-between mb-3">
+          <h3 class="font-bold text-slate-900 text-sm">प्रश्न पैलेट (Question Palette)</h3>
+          
+        </div>
+
+        <!-- Legend -->
+        <div class="grid grid-cols-2 gap-x-2 gap-y-1.5 text-xs text-slate-600 mb-3 pb-3 border-b border-slate-100">
+          <div class="flex items-center gap-1.5">
+            <span class="w-3.5 h-3.5 rounded bg-emerald-500 inline-block"></span>
+            <span>हल: <strong id="count-answered">0</strong></span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <span class="w-3.5 h-3.5 rounded bg-slate-200 inline-block"></span>
+            <span>शेष: <strong id="count-unanswered">50</strong></span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <span class="w-3.5 h-3.5 rounded bg-purple-600 inline-block"></span>
+            <span>पुनर्विचार: <strong id="count-review">0</strong></span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <span class="w-3.5 h-3.5 rounded bg-white border-2 border-blue-600 inline-block"></span>
+            <span>वर्तमान प्रश्न</span>
+          </div>
+        </div>
+
+        <!-- Chapter Quick Filter -->
+        <div id="palette-filter-row" class="flex flex-wrap gap-1.5 mb-3">
+          <button type="button" data-pfilter="all" class="pfilter-btn px-2 py-1 rounded-lg text-[11px] font-semibold bg-indigo-600 text-white">सभी</button>
+          <button type="button" data-pfilter="solid" class="pfilter-btn px-2 py-1 rounded-lg text-[11px] font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200">ठोस अवस्था</button>
+          <button type="button" data-pfilter="solution" class="pfilter-btn px-2 py-1 rounded-lg text-[11px] font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200">विलयन</button>
+          <button type="button" data-pfilter="electro" class="pfilter-btn px-2 py-1 rounded-lg text-[11px] font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200">वैद्युत रसायन</button>
+        </div>
+
+        <!-- Number Grid -->
+        <div id="palette-grid" class="grid grid-cols-6 sm:grid-cols-8 lg:grid-cols-5 gap-2 max-h-[340px] overflow-y-auto thin-scroll p-1"></div>
+      </aside>
+    </main>
+  </div>
+
+  <!-- Mobile Palette Overlay Drawer -->
+  <div id="mobile-palette-backdrop" class="hidden fixed inset-0 z-40 bg-slate-900/50 backdrop-blur-xs lg:hidden flex items-end">
+    <div class="bg-white w-full rounded-t-3xl p-5 max-h-[82vh] flex flex-col shadow-2xl">
+      <div class="flex items-center justify-between mb-3">
+        <h3 class="font-bold text-slate-900 text-base">प्रश्न पैलेट</h3>
+        <button type="button" id="mobile-drawer-close" class="w-8 h-8 rounded-full bg-slate-100 text-slate-600 font-bold flex items-center justify-center">✕</button>
+      </div>
+      <div class="flex flex-wrap gap-3 text-xs text-slate-600 mb-3 pb-3 border-b border-slate-100">
+        <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-emerald-500"></span>हल: <strong id="m-count-answered">0</strong></span>
+        <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-slate-200"></span>शेष: <strong id="m-count-unanswered">50</strong></span>
+        <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-purple-600"></span>पुनर्विचार: <strong id="m-count-review">0</strong></span>
+      </div>
+      <div id="mobile-palette-grid" class="grid grid-cols-6 gap-2 overflow-y-auto thin-scroll p-1 flex-1"></div>
+    </div>
+  </div>
+
+  <!-- Submit Confirmation Modal -->
+  <div id="submit-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl">
+      <h3 class="text-lg font-bold text-slate-900 mb-1">क्या आप परीक्षा जमा करना चाहते हैं?</h3>
+      <p class="text-sm text-slate-500 mb-4">जमा करने के बाद आप अपने उत्तर बदल नहीं पाएंगे।</p>
+
+      <div class="grid grid-cols-3 gap-2.5 mb-5 text-center">
+        <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-2.5">
+          <div id="modal-answered" class="text-xl font-bold text-emerald-700">0</div>
+          <div class="text-[11px] font-semibold text-emerald-800">हल किए गए</div>
+        </div>
+        <div class="bg-slate-100 border border-slate-200 rounded-xl p-2.5">
+          <div id="modal-unanswered" class="text-xl font-bold text-slate-700">0</div>
+          <div class="text-[11px] font-semibold text-slate-600">छोड़े गए</div>
+        </div>
+        <div class="bg-purple-50 border border-purple-200 rounded-xl p-2.5">
+          <div id="modal-review" class="text-xl font-bold text-purple-700">0</div>
+          <div class="text-[11px] font-semibold text-purple-800">पुनर्विचार</div>
+        </div>
+      </div>
+
+      <div class="flex gap-2.5">
+        <button type="button" id="cancel-submit-btn" class="flex-1 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 text-sm font-semibold transition">
+          वापस जाएं
+        </button>
+        <button type="button" id="confirm-submit-btn" class="flex-1 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-sm transition">
+          हाँ, जमा करें
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================== -->
+  <!-- VIEW 3: RESULT & ANSWER REVIEW SCREEN      -->
+  <!-- ========================================== -->
+  <div id="result-view" class="hidden flex-1 flex flex-col">
+    <header class="bg-gradient-to-r from-indigo-900 via-indigo-800 to-blue-800 text-white shadow-md">
+      <div class="max-w-5xl mx-auto px-4 py-5 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <p class="text-xs uppercase tracking-wider text-amber-200 font-bold">BABA COACHING BY RAKESH SIR</p>
+          <h1 class="text-xl sm:text-2xl font-bold">कक्षा 12 रसायन विज्ञान — ऑनलाइन परीक्षा परिणाम</h1>
+        </div>
+        <button type="button" id="retake-top-btn" class="no-print px-4 py-2 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-white text-sm font-semibold transition">
+          नई परीक्षा शुरू करें
+        </button>
+      </div>
+    </header>
+
+    <main class="max-w-5xl w-full mx-auto px-4 py-6 space-y-6 flex-1">
+      <!-- Score Overview Card -->
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm print-shadow-none p-5 sm:p-7">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-5 pb-5 border-b border-slate-100">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-1.5">
+              <span id="res-division-badge" class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800">प्रथम श्रेणी</span>
+              <span id="res-date" class="text-xs text-slate-500"></span>
+            </div>
+            <h2 id="res-student-name" class="text-xl sm:text-2xl font-bold text-slate-900">छात्र का नाम</h2>
+            <p id="res-student-meta" class="text-sm text-slate-600 mt-0.5">मोबाइल नंबर: --</p>
+          </div>
+          <div class="flex items-center gap-4 bg-slate-50 border border-slate-200 rounded-2xl px-5 py-3.5 shrink-0">
+            <div class="text-center">
+              <div id="res-score" class="text-3xl sm:text-4xl font-extrabold text-indigo-700">0/50</div>
+              <div class="text-xs font-semibold text-slate-500">कुल प्राप्तांक</div>
+            </div>
+            <div class="h-10 w-px bg-slate-200"></div>
+            <div class="text-center">
+              <div id="res-percent" class="text-2xl sm:text-3xl font-extrabold text-emerald-600">0%</div>
+              <div class="text-xs font-semibold text-slate-500">प्रतिशत</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Secondary Stats -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-5">
+          <div class="bg-emerald-50/70 border border-emerald-200 rounded-xl p-3 text-center">
+            <div id="res-correct" class="text-xl font-bold text-emerald-700">0</div>
+            <div class="text-xs font-medium text-emerald-800">सही उत्तर</div>
+          </div>
+          <div class="bg-rose-50/70 border border-rose-200 rounded-xl p-3 text-center">
+            <div id="res-incorrect" class="text-xl font-bold text-rose-700">0</div>
+            <div class="text-xs font-medium text-rose-800">गलत उत्तर</div>
+          </div>
+          <div class="bg-slate-100 border border-slate-200 rounded-xl p-3 text-center">
+            <div id="res-skipped" class="text-xl font-bold text-slate-700">0</div>
+            <div class="text-xs font-medium text-slate-600">छोड़े गए</div>
+          </div>
+          <div class="bg-blue-50/70 border border-blue-200 rounded-xl p-3 text-center">
+            <div id="res-time-taken" class="text-xl font-bold text-blue-700">0:00</div>
+            <div class="text-xs font-medium text-blue-800">लिया गया समय</div>
+          </div>
+        </div>
+
+        <!-- Teacher Sharing & Export Bar -->
+        <div class="no-print mt-5 pt-5 border-t border-slate-100 flex flex-wrap gap-2.5">
+          <button type="button" id="copy-result-btn" class="px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold shadow-sm transition flex items-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2"/>
+            </svg>
+            <span>परिणाम कॉपी करें (शिक्षक को भेजने हेतु)</span>
+          </button>
+          <button type="button" id="download-csv-btn" class="px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-800 text-sm font-semibold transition flex items-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+            </svg>
+            <span>CSV रिपोर्ट डाउनलोड करें</span>
+          </button>
+          <button type="button" id="print-result-btn" class="px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-800 text-sm font-semibold transition flex items-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/>
+            </svg>
+            <span>प्रिंट / PDF</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Chapter-wise Breakdown -->
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm print-shadow-none p-5 sm:p-6">
+        <h3 class="text-base font-bold text-slate-900 mb-4">अध्याय-वार प्रदर्शन (Chapter-wise Analysis)</h3>
+        <div id="chapter-breakdown" class="space-y-4"></div>
+      </div>
+
+      <!-- Detailed Question Review -->
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm print-shadow-none p-5 sm:p-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <h3 class="text-base font-bold text-slate-900">उत्तर कुंजी एवं व्याख्या (Answer Key & Solutions)</h3>
+          <div class="no-print flex flex-wrap gap-1.5" id="review-filter-bar">
+            <button type="button" data-rfilter="all" class="rfilter-btn px-3 py-1 rounded-lg text-xs font-semibold bg-indigo-600 text-white">सभी</button>
+            <button type="button" data-rfilter="correct" class="rfilter-btn px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200">सही</button>
+            <button type="button" data-rfilter="incorrect" class="rfilter-btn px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200">गलत</button>
+            <button type="button" data-rfilter="skipped" class="rfilter-btn px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200">छोड़े गए</button>
+          </div>
+        </div>
+        <div id="review-list" class="space-y-4"></div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    // =========================================================================
+    // QUESTION BANK: 50 BSEB Class 12 Chemistry MCQs (Hindi)
+    // Solid State (17) + Solution (17) + Electrochemistry (16) = 50 Questions
+    // =========================================================================
+    const CHAPTER_LABELS = {
+      solid: 'ठोस अवस्था',
+      solution: 'विलयन',
+      electro: 'वैद्युत रसायन'
+    };
+
+    const CHAPTER_COLORS = {
+      solid: { badge: 'bg-indigo-100 text-indigo-800', bar: 'bg-indigo-600' },
+      solution: { badge: 'bg-teal-100 text-teal-800', bar: 'bg-teal-600' },
+      electro: { badge: 'bg-amber-100 text-amber-800', bar: 'bg-amber-600' }
+    };
+
+    const QUESTION_BANK = [
+      // ----------------- CHAPTER 1: ठोस अवस्था (17) -----------------
+      {
+        id: 1,
+        chapter: 'solid',
+        q: 'निम्नलिखित में से कौन अक्रिस्टलीय ठोस (Amorphous solid) का उदाहरण है?',
+        options: ['NaCl (सोडियम क्लोराइड)', 'काँच (Glass)', 'हीरा (Diamond)', 'ग्रेफाइट (Graphite)'],
+        answer: 1,
+        exp: 'काँच एक अतिशीतित द्रव तथा अक्रिस्टलीय ठोस है क्योंकि इसमें अवयवी कणों की कोई दीर्घ-परासी व्यवस्था नहीं होती।'
+      },
+      {
+        id: 2,
+        chapter: 'solid',
+        q: 'अंतःकेंद्रित घनीय (BCC) एकक कोष्ठिका में परमाणुओं की कुल संख्या कितनी होती है?',
+        options: ['1', '2', '4', '6'],
+        answer: 1,
+        exp: 'BCC में 8 कोनों पर (8 × 1/8 = 1) तथा 1 अंतःकेंद्र में (1 × 1 = 1) परमाणु होता है। अतः कुल Z = 1 + 1 = 2।'
+      },
+      {
+        id: 3,
+        chapter: 'solid',
+        q: 'फलक-केंद्रित घनीय (FCC) एकक कोष्ठिका में संकुलन दक्षता (Packing Efficiency) कितनी होती है?',
+        options: ['52.4%', '68%', '74%', '80%'],
+        answer: 2,
+        exp: 'FCC (तथा HCP) संरचना की संकुलन दक्षता सर्वाधिक 74% होती है, जबकि BCC की 68% और सरल घनीय (SC) की 52.4% होती है।'
+      },
+      {
+        id: 4,
+        chapter: 'solid',
+        q: 'NaCl क्रिस्टल में प्रत्येक Na<sup>+</sup> आयन कितने Cl<sup>-</sup> आयनों से घिरा होता है?',
+        options: ['4', '6', '8', '12'],
+        answer: 1,
+        exp: 'NaCl की संरचना में समन्वय संख्या 6 : 6 होती है। प्रत्येक Na<sup>+</sup> आयन 6 Cl<sup>-</sup> आयनों से अष्टफलकीय रूप में घिरा होता है।'
+      },
+      {
+        id: 5,
+        chapter: 'solid',
+        q: 'निम्नलिखित में से किस दोष के कारण क्रिस्टल का घनत्व कम हो जाता है?',
+        options: ['फ्रेंकेल दोष (Frenkel defect)', 'शॉट्की दोष (Schottky defect)', 'अंतराकाशी दोष', 'F-केंद्र दोष'],
+        answer: 1,
+        exp: 'शॉट्की दोष में समान संख्या में धनायन और ऋणायन अपने जालक स्थलों से लुप्त हो जाते हैं, जिससे क्रिस्टल का द्रव्यमान और घनत्व घट जाता है।'
+      },
+      {
+        id: 6,
+        chapter: 'solid',
+        q: 'निम्नलिखित में से किस आयनिक ठोस में फ्रेंकेल तथा शॉट्की दोनों दोष पाए जाते हैं?',
+        options: ['NaCl', 'KCl', 'AgBr', 'CsCl'],
+        answer: 2,
+        exp: 'AgBr (सिल्वर ब्रोमाइड) एकमात्र सामान्य यौगिक है जो फ्रेंकेल और शॉट्की दोनों प्रकार के दोष प्रदर्शित करता है।'
+      },
+      {
+        id: 7,
+        chapter: 'solid',
+        q: 'क्रिस्टल में F-केंद्र (F-centre) की उपस्थिति से क्रिस्टल हो जाता है:',
+        options: ['रंगहीन एवं प्रतिचुंबकीय', 'रंगीन एवं अनुचुंबकीय', 'केवल विद्युत कुचालक', 'लौहचुंबकीय'],
+        answer: 1,
+        exp: 'ऋणायन रिक्तिका में फँसा हुआ अयुग्मित इलेक्ट्रॉन F-केंद्र कहलाता है। दृश्य प्रकाश अवशोषित कर उत्तेजित होने से क्रिस्टल रंगीन और अयुग्मित इलेक्ट्रॉन के कारण अनुचुंबकीय हो जाता है।'
+      },
+      {
+        id: 8,
+        chapter: 'solid',
+        q: 'सिलिकॉन (Si) में फॉस्फोरस (P) की थोड़ी मात्रा मिलाने पर किस प्रकार का अर्धचालक प्राप्त होता है?',
+        options: ['p-प्रकार का अर्धचालक', 'n-प्रकार का अर्धचालक', 'कुचालक', 'अतिचालक'],
+        answer: 1,
+        exp: 'फॉस्फोरस वर्ग 15 का तत्व है (5 संयोजकता इलेक्ट्रॉन)। Si (वर्ग 14) में मिलाने पर एक अतिरिक्त इलेक्ट्रॉन मुक्त रहता है, जिससे n-प्रकार का अर्धचालक बनता है।'
+      },
+      {
+        id: 9,
+        chapter: 'solid',
+        q: 'ब्रैग समीकरण (Bragg\'s Equation) का सही रूप है:',
+        options: ['nλ = d sinθ', 'nλ = 2d sinθ', '2nλ = d sinθ', 'λ = 2nd sinθ'],
+        answer: 1,
+        exp: 'X-किरण विवर्तन के लिए ब्रैग समीकरण nλ = 2d sinθ होता है।'
+      },
+      {
+        id: 10,
+        chapter: 'solid',
+        q: 'मूल क्रिस्टल तंत्रों (Crystal systems) की कुल संख्या होती है:',
+        options: ['4', '7', '12', '14'],
+        answer: 1,
+        exp: 'ज्यामिति के आधार पर कुल 7 मूल क्रिस्टल तंत्र (घनीय, द्विसमलम्बाक्ष, विषमलम्बाक्ष आदि) और 14 ब्रेवे जालक होते हैं।'
+      },
+      {
+        id: 11,
+        chapter: 'solid',
+        q: 'ब्रेवे जालकों (Bravais lattices) की कुल संख्या कितनी होती है?',
+        options: ['7', '10', '14', '21'],
+        answer: 2,
+        exp: '7 मूल क्रिस्टल तंत्रों से कुल 14 संभव त्रिविमीय जालक बनते हैं, जिन्हें ब्रेवे जालक कहते हैं।'
+      },
+      {
+        id: 12,
+        chapter: 'solid',
+        q: 'सरल घनीय (Simple Cubic) एकक कोष्ठिका में रिक्त स्थान (Empty space) का प्रतिशत होता है:',
+        options: ['26%', '32%', '47.6%', '52.4%'],
+        answer: 2,
+        exp: 'सरल घनीय जालक की संकुलन दक्षता 52.4% होती है। इसलिए रिक्त स्थान = 100% − 52.4% = 47.6%।'
+      },
+      {
+        id: 13,
+        chapter: 'solid',
+        q: 'निम्नलिखित में से कौन-सा पदार्थ लौहचुंबकीय (Ferromagnetic) है?',
+        options: ['NaCl', 'H<sub>2</sub>O', 'Fe (लोहा)', 'TiO<sub>2</sub>'],
+        answer: 2,
+        exp: 'लोहा (Fe), कोबाल्ट (Co) और निकेल (Ni) लौहचुंबकीय पदार्थ हैं जो चुंबकीय क्षेत्र द्वारा प्रबलता से आकर्षित होते हैं।'
+      },
+      {
+        id: 14,
+        chapter: 'solid',
+        q: 'हीरा (Diamond) किस प्रकार के ठोस का उदाहरण है?',
+        options: ['आयनिक ठोस', 'आण्विक ठोस', 'धात्विक ठोस', 'सहसंयोजक (नेटवर्क) ठोस'],
+        answer: 3,
+        exp: 'हीरा में कार्बन परमाणु प्रबल सहसंयोजक बंधों द्वारा त्रिविमीय नेटवर्क संरचना बनाते हैं, इसलिए यह सहसंयोजक ठोस है।'
+      },
+      {
+        id: 15,
+        chapter: 'solid',
+        q: 'CsCl (सीजियम क्लोराइड) क्रिस्टल की समन्वय संख्या होती है:',
+        options: ['4 : 4', '6 : 6', '8 : 8', '12 : 12'],
+        answer: 2,
+        exp: 'CsCl क्रिस्टल में प्रत्येक Cs<sup>+</sup> आयन 8 Cl<sup>-</sup> आयनों से और प्रत्येक Cl<sup>-</sup> आयन 8 Cs<sup>+</sup> आयनों से घिरा होता है।'
+      },
+      {
+        id: 16,
+        chapter: 'solid',
+        q: 'फलक-केंद्रित घनीय (FCC) एकक कोष्ठिका में कुल परमाणुओं की संख्या (Z) होती है:',
+        options: ['1', '2', '3', '4'],
+        answer: 3,
+        exp: 'FCC में 8 कोनों पर (8 × 1/8 = 1) तथा 6 फलक केंद्रों पर (6 × 1/2 = 3) परमाणु होते हैं। अतः Z = 1 + 3 = 4।'
+      },
+      {
+        id: 17,
+        chapter: 'solid',
+        q: 'यदि किसी निविड संकुलित संरचना में परमाणुओं की संख्या N हो, तो चतुष्फलकीय रिक्तियों (Tetrahedral voids) की संख्या होगी:',
+        options: ['N/2', 'N', '2N', '4N'],
+        answer: 2,
+        exp: 'किसी क्रिस्टल में N परमाणु होने पर अष्टफलकीय रिक्तियों की संख्या N तथा चतुष्फलकीय रिक्तियों की संख्या 2N होती है।'
+      },
+
+      // ----------------- CHAPTER 2: विलयन (17) -----------------
+      {
+        id: 18,
+        chapter: 'solution',
+        q: 'मोलरता (Molarity) की इकाई होती है:',
+        options: ['mol kg<sup>-1</sup>', 'mol L<sup>-1</sup>', 'g L<sup>-1</sup>', 'इकाईरहित'],
+        answer: 1,
+        exp: 'मोलरता = विलेय के मोलों की संख्या / विलयन का आयतन (लीटर में)। अतः इसकी इकाई mol L<sup>-1</sup> होती है।'
+      },
+      {
+        id: 19,
+        chapter: 'solution',
+        q: 'निम्नलिखित में से कौन-सा सांद्रता पद ताप (Temperature) पर निर्भर नहीं करता है?',
+        options: ['मोलरता (Molarity)', 'नॉर्मलता (Normality)', 'मोललता (Molality)', 'फॉर्मलता (Formality)'],
+        answer: 2,
+        exp: 'मोललता में केवल द्रव्यमान (मोल एवं विलायक का kg में भार) प्रयुक्त होता है जो ताप से प्रभावित नहीं होता। आयतन ताप पर निर्भर करता है।'
+      },
+      {
+        id: 20,
+        chapter: 'solution',
+        q: 'शुद्ध जल की मोलरता कितनी होती है?',
+        options: ['18 M', '50 M', '55.55 M', '100 M'],
+        answer: 2,
+        exp: '1 लीटर (1000 g) जल का मोल = 1000 / 18 = 55.55 mol। अतः शुद्ध जल की मोलरता 55.55 M होती है।'
+      },
+      {
+        id: 21,
+        chapter: 'solution',
+        q: 'निम्नलिखित में से कौन-सा अणुसंख्यक गुणधर्म (Colligative property) नहीं है?',
+        options: ['वाष्प दाब का आपेक्षिक अवनमन', 'क्वथनांक का उन्नयन', 'प्रकाशीय सक्रियता', 'परासरण दाब'],
+        answer: 2,
+        exp: 'प्रकाशीय सक्रियता अणु की संरचना पर निर्भर करती है, कणों की संख्या पर नहीं; इसलिए यह अणुसंख्यक गुणधर्म नहीं है।'
+      },
+      {
+        id: 22,
+        chapter: 'solution',
+        q: 'राउल्ट का नियम (Raoult\'s Law) किस प्रकार के विलयन पर पूर्णतः लागू होता है?',
+        options: ['आदर्श विलयन', 'अनादर्श विलयन', 'कोलॉइडी विलयन', 'निलंबन'],
+        answer: 0,
+        exp: 'जो विलयन सभी ताप और सांद्रता पर राउल्ट के नियम का पालन करते हैं, वे आदर्श विलयन कहलाते हैं।'
+      },
+      {
+        id: 23,
+        chapter: 'solution',
+        q: 'हेनरी के नियम के अनुसार स्थिर ताप पर किसी गैस की द्रव में विलेयता किसके समानुपाती होती है?',
+        options: ['द्रव के आयतन के', 'गैस के आंशिक दाब के', 'विलयन के घनत्व के', 'विलेय के मोलर द्रव्यमान के'],
+        answer: 1,
+        exp: 'हेनरी का नियम: p = K<sub>H</sub> × x, अर्थात् द्रव के ऊपर गैस का आंशिक दाब उसकी विलेयता (मोल प्रभाज) के समानुपाती होता है।'
+      },
+      {
+        id: 24,
+        chapter: 'solution',
+        q: 'तनु विलयन के परासरण दाब (π) का सही सूत्र है:',
+        options: ['π = C / RT', 'π = CRT', 'π = RT / C', 'π = nRT'],
+        answer: 1,
+        exp: 'वांट हॉफ के अनुसार तनु विलयन का परासरण दाब π = (n/V)RT = CRT होता है।'
+      },
+      {
+        id: 25,
+        chapter: 'solution',
+        q: 'समान ताप पर समान परासरण दाब रखने वाले दो विलयन कहलाते हैं:',
+        options: ['अतिपरासारी विलयन', 'अल्पपरासारी विलयन', 'समपरासारी विलयन (Isotonic)', 'संतृप्त विलयन'],
+        answer: 2,
+        exp: 'समान परासरण दाब वाले विलयनों को समपरासारी (Isotonic) विलयन कहा जाता है। इनके बीच शुद्ध परासरण नहीं होता।'
+      },
+      {
+        id: 26,
+        chapter: 'solution',
+        q: 'Ba(NO<sub>3</sub>)<sub>2</sub> विलयन के पूर्ण वियोजन पर वांट हॉफ गुणांक (i) का मान होता है:',
+        options: ['1', '2', '3', '4'],
+        answer: 2,
+        exp: 'Ba(NO<sub>3</sub>)<sub>2</sub> → Ba<sup>2+</sup> + 2NO<sub>3</sub><sup>-</sup>। कुल उत्पन्न आयन = 1 + 2 = 3, अतः पूर्ण वियोजन पर i = 3।'
+      },
+      {
+        id: 27,
+        chapter: 'solution',
+        q: 'निम्नलिखित में से किस 0.1 M जलीय विलयन का क्वथनांक सबसे अधिक होगा?',
+        options: ['यूरिया', 'ग्लूकोज़', 'NaCl', 'Na<sub>2</sub>SO<sub>4</sub>'],
+        answer: 3,
+        exp: 'क्वथनांक का उन्नयन ΔT<sub>b</sub> ∝ i × m। Na<sub>2</sub>SO<sub>4</sub> के लिए i = 3 (सर्वाधिक आयन संख्या), अतः इसका क्वथनांक सर्वाधिक होगा।'
+      },
+      {
+        id: 28,
+        chapter: 'solution',
+        q: 'यदि NaCl का जलीय विलयन में 100% वियोजन हो, तो इसका वांट हॉफ गुणांक (i) होगा:',
+        options: ['0.5', '1', '2', '3'],
+        answer: 2,
+        exp: 'NaCl → Na<sup>+</sup> + Cl<sup>-</sup>। 1 अणु से 2 आयन बनते हैं, अतः पूर्ण वियोजन पर i = 2।'
+      },
+      {
+        id: 29,
+        chapter: 'solution',
+        q: 'किसी विलयन में उपस्थित सभी घटकों के मोल प्रभाज (Mole fraction) का योग सदैव होता है:',
+        options: ['0', '0.5', '1', '100'],
+        answer: 2,
+        exp: 'द्वि-अंगी विलयन में x<sub>A</sub> + x<sub>B</sub> = 1 होता है। सभी घटकों के मोल प्रभाज का योग हमेशा 1 होता है।'
+      },
+      {
+        id: 30,
+        chapter: 'solution',
+        q: 'एसीटोन और क्लोरोफॉर्म का मिश्रण राउल्ट के नियम से किस प्रकार का विचलन दर्शाता है?',
+        options: ['धनात्मक विचलन', 'ऋणात्मक विचलन', 'कोई विचलन नहीं', 'शून्य विचलन'],
+        answer: 1,
+        exp: 'एसीटोन और क्लोरोफॉर्म के बीच हाइड्रोजन बंध बन जाने से आकर्षण बल बढ़ जाता है और वाष्प दाब घट जाता है, अतः यह ऋणात्मक विचलन दर्शाता है।'
+      },
+      {
+        id: 31,
+        chapter: 'solution',
+        q: 'मानव रक्त की कोशिकाओं के साथ समपरासारी NaCl विलयन की सांद्रता लगभग होती है:',
+        options: ['0.1% (w/v)', '0.5% (w/v)', '0.9% (w/v)', '5.0% (w/v)'],
+        answer: 2,
+        exp: '0.9% (w/v) NaCl विलयन (Normal Saline) मानव रक्त के समपरासारी होता है।'
+      },
+      {
+        id: 32,
+        chapter: 'solution',
+        q: 'मोलल उन्नयन स्थिरांक (K<sub>b</sub>) की इकाई होती है:',
+        options: ['K kg mol<sup>-1</sup>', 'K mol kg<sup>-1</sup>', 'K L mol<sup>-1</sup>', 'kg mol<sup>-1</sup>'],
+        answer: 0,
+        exp: 'ΔT<sub>b</sub> = K<sub>b</sub> × m ⇒ K<sub>b</sub> = ΔT<sub>b</sub> / m = K / (mol kg<sup>-1</sup>) = K kg mol<sup>-1</sup>।'
+      },
+      {
+        id: 33,
+        chapter: 'solution',
+        q: 'परासरण की क्रिया में अर्धपारगम्य झिल्ली (SPM) से होकर केवल किसके अणु गुजरते हैं?',
+        options: ['केवल विलेय के अणु', 'केवल विलायक के अणु', 'विलेय और विलायक दोनों', 'केवल आयन'],
+        answer: 1,
+        exp: 'अर्धपारगम्य झिल्ली केवल विलायक (जैसे जल) के छोटे अणुओं को आर-पार जाने देती है, विलेय के अणुओं को नहीं।'
+      },
+      {
+        id: 34,
+        chapter: 'solution',
+        q: 'बेंजोइक अम्ल का बेंजीन में द्विलकीकरण (Dimerization) होने पर वांट हॉफ गुणांक (i) का मान होता है:',
+        options: ['1 से अधिक', '1 के बराबर', '1 से कम (लगभग 0.5)', 'शून्य'],
+        answer: 2,
+        exp: 'संघनन (द्विलकीकरण) में दो अणु मिलकर एक कण बनाते हैं (2C<sub>6</sub>H<sub>5</sub>COOH ⇌ (C<sub>6</sub>H<sub>5</sub>COOH)<sub>2</sub>), जिससे i < 1 (पूर्ण संघनन पर 0.5) हो जाता है।'
+      },
+
+      // ----------------- CHAPTER 3: वैद्युत रसायन (16) -----------------
+      {
+        id: 35,
+        chapter: 'electro',
+        q: '1 फैराडे (1 F) विद्युत आवेश का मान लगभग कितना होता है?',
+        options: ['9650 C', '96500 C', '1.6 × 10<sup>-19</sup> C', '6.022 × 10<sup>23</sup> C'],
+        answer: 1,
+        exp: '1 मोल इलेक्ट्रॉनों पर कुल आवेश 1 फैराडे कहलाता है: F = N<sub>A</sub> × e ≈ 96487 C mol<sup>-1</sup> ≈ 96500 C।'
+      },
+      {
+        id: 36,
+        chapter: 'electro',
+        q: 'विशिष्ट चालकता (कप्पा, κ) की SI इकाई होती है:',
+        options: ['S m', 'S m<sup>-1</sup>', 'S m<sup>2</sup> mol<sup>-1</sup>', 'ohm m'],
+        answer: 1,
+        exp: 'कप्पा (κ) = प्रतिरोधकता (ρ) का व्युत्क्रम। ρ की SI इकाई Ω·m है, अतः κ की SI इकाई Ω<sup>-1</sup> m<sup>-1</sup> या S m<sup>-1</sup> है।'
+      },
+      {
+        id: 37,
+        chapter: 'electro',
+        q: 'सेल स्थिरांक (Cell constant, G*) का सूत्र होता है:',
+        options: ['A / l', 'l / A', 'l × A', 'R × A'],
+        answer: 1,
+        exp: 'इलेक्ट्रोडों के बीच की दूरी (l) और अनुप्रस्थ काट के क्षेत्रफल (A) का अनुपात (l/A) सेल स्थिरांक कहलाता है।'
+      },
+      {
+        id: 38,
+        chapter: 'electro',
+        q: 'फैराडे के विद्युत अपघटन के प्रथम नियम का गणितीय रूप है:',
+        options: ['m = Z / Q', 'm = Z × I × t', 'm = I × t / Z', 'm = E × Z'],
+        answer: 1,
+        exp: 'इलेक्ट्रोड पर निक्षेपित पदार्थ का द्रव्यमान (m) प्रवाहित आवेश (Q = I × t) के समानुपाती होता है: m = ZQ = ZIt।'
+      },
+      {
+        id: 39,
+        chapter: 'electro',
+        q: 'मोलर चालकता (Λ<sub>m</sub>) का सूत्र (जब κ की इकाई S cm<sup>-1</sup> हो) होता है:',
+        options: ['κ × M / 1000', 'κ × 1000 / M', '1000 / (κ × M)', 'κ × M'],
+        answer: 1,
+        exp: 'Λ<sub>m</sub> (S cm<sup>2</sup> mol<sup>-1</sup>) = (κ × 1000) / M, जहाँ M विलयन की मोलरता है।'
+      },
+      {
+        id: 40,
+        chapter: 'electro',
+        q: 'अनंत तनुता पर किसी दुर्बल विद्युत अपघट्य की मोलर चालकता ज्ञात करने के लिए किस नियम का उपयोग किया जाता है?',
+        options: ['हेनरी का नियम', 'राउल्ट का नियम', 'कोलराउश का नियम', 'बॉयल्स का नियम'],
+        answer: 2,
+        exp: 'कोलराउश के आयनों के स्वतंत्र अभिगमन के नियम के अनुसार अनंत तनुता पर मोलर चालकता धनायन और ऋणायन की सीमांत मोलर चालकताओं का योग होती है।'
+      },
+      {
+        id: 41,
+        chapter: 'electro',
+        q: 'डेनियल सेल (Zn | Zn<sup>2+</sup> || Cu<sup>2+</sup> | Cu) का मानक सेल विभव (E°<sub>cell</sub>) होता है:',
+        options: ['0.34 V', '0.76 V', '1.10 V', '2.00 V'],
+        answer: 2,
+        exp: 'E°<sub>cell</sub> = E°<sub>cathode</sub> − E°<sub>anode</sub> = (+0.34 V) − (−0.76 V) = 1.10 V।'
+      },
+      {
+        id: 42,
+        chapter: 'electro',
+        q: 'गैल्वेनिक सेल (विद्युत रासायनिक सेल) में एनोड (Anode) पर कौन-सी अभिक्रिया होती है?',
+        options: ['अपचयन (Reduction)', 'ऑक्सीकरण (Oxidation)', 'उदासीनीकरण', 'जल-अपघटन'],
+        answer: 1,
+        exp: 'सभी सेलों में एनोड पर सदैव ऑक्सीकरण (इलेक्ट्रॉन का त्याग) होता है। गैल्वेनिक सेल में एनोड ऋणात्मक इलेक्ट्रोड होता है।'
+      },
+      {
+        id: 43,
+        chapter: 'electro',
+        q: 'सीसा संचायक बैटरी (Lead storage battery) में विद्युत अपघट्य के रूप में प्रयुक्त होता है:',
+        options: ['HCl विलयन', 'HNO<sub>3</sub> विलयन', 'H<sub>2</sub>SO<sub>4</sub> विलयन', 'KOH विलयन'],
+        answer: 2,
+        exp: 'सीसा संचायक बैटरी में 38% (लगभग) सल्फ्यूरिक अम्ल (H<sub>2</sub>SO<sub>4</sub>) विद्युत अपघट्य के रूप में उपयोग किया जाता है।'
+      },
+      {
+        id: 44,
+        chapter: 'electro',
+        q: '1 मोल Al<sup>3+</sup> आयन को Al में अपचयित करने के लिए कितने फैराडे विद्युत आवेश की आवश्यकता होगी?',
+        options: ['1 F', '2 F', '3 F', '6 F'],
+        answer: 2,
+        exp: 'Al<sup>3+</sup> + 3e<sup>-</sup> → Al। चूँकि 1 मोल Al<sup>3+</sup> के लिए 3 मोल इलेक्ट्रॉन आवश्यक हैं, इसलिए 3 F विद्युत लगेगी।'
+      },
+      {
+        id: 45,
+        chapter: 'electro',
+        q: 'तनुता बढ़ाने (विलयन में जल मिलाने) पर किसी विद्युत अपघट्य की मोलर चालकता (Λ<sub>m</sub>):',
+        options: ['घटती है', 'बढ़ती है', 'अपरिवर्तित रहती है', 'शून्य हो जाती है'],
+        answer: 1,
+        exp: 'तनुता बढ़ाने पर एक मोल विद्युत अपघट्य वाले विलयन का आयतन बढ़ता है और आयनों के बीच आकर्षण घटता है, इसलिए मोलर चालकता बढ़ती है।'
+      },
+      {
+        id: 46,
+        chapter: 'electro',
+        q: 'मानक हाइड्रोजन इलेक्ट्रोड (SHE) का मानक इलेक्ट्रोड विभव (E°) माना जाता है:',
+        options: ['−1.00 V', '0.00 V', '+1.00 V', '+0.76 V'],
+        answer: 1,
+        exp: 'सभी तापों पर मानक हाइड्रोजन इलेक्ट्रोड (SHE) का इलेक्ट्रोड विभव स्वेच्छा से शून्य (0.00 V) निर्धारित किया गया है।'
+      },
+      {
+        id: 47,
+        chapter: 'electro',
+        q: 'मानक गिब्स मुक्त ऊर्जा परिवर्तन (ΔG°) और मानक सेल विभव (E°<sub>cell</sub>) में सही संबंध है:',
+        options: ['ΔG° = nFE°<sub>cell</sub>', 'ΔG° = −nFE°<sub>cell</sub>', 'ΔG° = −E°<sub>cell</sub> / nF', 'ΔG° = nE°<sub>cell</sub> / F'],
+        answer: 1,
+        exp: 'उष्मागतिकी के अनुसार ΔG° = −nFE°<sub>cell</sub> होता है, जहाँ n स्थानांतरित इलेक्ट्रॉनों के मोलों की संख्या है।'
+      },
+      {
+        id: 48,
+        chapter: 'electro',
+        q: 'किसी गैल्वेनिक सेल में स्वतः प्रवर्तित (Spontaneous) अभिक्रिया होने के लिए E<sub>cell</sub> का मान होना चाहिए:',
+        options: ['ऋणात्मक (−ve)', 'शून्य (0)', 'धनात्मक (+ve)', 'अनंत'],
+        answer: 2,
+        exp: 'स्वतः प्रवर्तित अभिक्रिया के लिए ΔG < 0 होना चाहिए। चूँकि ΔG = −nFE<sub>cell</sub>, इसलिए E<sub>cell</sub> धनात्मक होना आवश्यक है।'
+      },
+      {
+        id: 49,
+        chapter: 'electro',
+        q: 'निम्नलिखित में से कौन-सा द्वितीयक सेल (Secondary cell / पुनः आवेशित करने योग्य) है?',
+        options: ['शुष्क सेल (लेक्लांशे सेल)', 'मरकरी सेल', 'सीसा संचायक बैटरी', 'इनमें से कोई नहीं'],
+        answer: 2,
+        exp: 'सीसा संचायक बैटरी को विद्युत धारा प्रवाहित कर पुनः आवेशित (recharge) किया जा सकता है, अतः यह द्वितीयक सेल है।'
+      },
+      {
+        id: 50,
+        chapter: 'electro',
+        q: 'लोहे पर जंग लगना (Rusting of iron) एक उदाहरण है:',
+        options: ['केवल भौतिक परिवर्तन', 'वैद्युत रासायनिक अभिक्रिया', 'केवल अपचयन अभिक्रिया', 'अवक्षेपण अभिक्रिया'],
+        answer: 1,
+        exp: 'संक्षारण (जंग लगना) एक वैद्युत रासायनिक प्रक्रिया है जिसमें लोहे की सतह पर लघु एनोड और कैथोड बन जाते हैं।'
+      }
+    ];
+
+    // =========================================================================
+    // STATE MANAGEMENT
+    // =========================================================================
+    const state = {
+      mode: 'all', // 'all' | 'solid' | 'solution' | 'electro'
+      shuffle: false,
+      timerEnabled: true,
+      student: { name: '', mobile: '', section: '' },
+      questions: [],
+      responses: {}, // { [questionId]: selectedOptionIndex }
+      reviewMarks: {}, // { [questionId]: true/false }
+      currentIdx: 0,
+      paletteFilter: 'all',
+      reviewFilter: 'all',
+      totalSeconds: 3600,
+      remainingSeconds: 3600,
+      startTimeMs: 0,
+      elapsedSeconds: 0,
+      timerInterval: null,
+      submitted: false
+    };
+
+    const OPTION_KEYS = ['A', 'B', 'C', 'D'];
+
+    // DOM Helpers
+    const $ = id => document.getElementById(id);
+
+    function showToast(msg) {
+      const toast = $('toast');
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(toast._t);
+      toast._t = setTimeout(() => toast.classList.add('hidden'), 2600);
+    }
+
+    function formatTime(sec) {
+      const s = Math.max(0, Math.floor(sec));
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return `${String(m).padStart(2, '0')}:${String(r).padStart(2, '0')}`;
+    }
+
+    function shuffleArray(arr) {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function getQuestionsForMode(mode) {
+      if (mode === 'all') return QUESTION_BANK.slice();
+      return QUESTION_BANK.filter(q => q.chapter === mode);
+    }
+
+    function getDurationForMode(mode) {
+      return mode === 'all' ? 60 * 60 : 20 * 60;
+    }
+
+    // =========================================================================
+    // START SCREEN INTERACTIONS
+    // =========================================================================
+    function updateStartPreview() {
+      const qs = getQuestionsForMode(state.mode);
+      const mins = getDurationForMode(state.mode) / 60;
+      $('preview-q-count').textContent = qs.length;
+      $('preview-marks').textContent = qs.length;
+      $('preview-time').textContent = $('timer-toggle').checked ? `${mins} मि.` : 'असीमित';
+    }
+
+    document.querySelectorAll('.mode-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.mode = btn.dataset.mode;
+        document.querySelectorAll('.mode-btn').forEach(b => {
+          b.className = 'mode-btn text-left p-3 rounded-xl border border-slate-200 bg-white hover:border-indigo-300 transition';
+          b.querySelector('div:first-child').className = 'font-bold text-sm text-slate-800';
+          b.querySelector('div:last-child').className = 'text-xs text-slate-500 mt-0.5';
+        });
+        btn.className = 'mode-btn text-left p-3 rounded-xl border-2 border-indigo-600 bg-indigo-50/70 transition';
+        btn.querySelector('div:first-child').className = 'font-bold text-sm text-indigo-900';
+        btn.querySelector('div:last-child').className = 'text-xs text-indigo-700 mt-0.5';
+        updateStartPreview();
+      });
+    });
+
+    $('timer-toggle').addEventListener('change', updateStartPreview);
+
+    $('start-form').addEventListener('submit', e => {
+      e.preventDefault();
+      const name = $('student-name').value.trim();
+      const mobile = $('student-mobile').value.replace(/\D/g, '').trim();
+      const section = $('student-section').value.trim();
+      if (!name || mobile.length !== 10) {
+        showToast('कृपया सही नाम और 10 अंकों का मोबाइल नंबर दर्ज करें।');
+        return;
+      }
+
+      state.student = { name, mobile, section };
+      state.shuffle = $('shuffle-toggle').checked;
+      state.timerEnabled = $('timer-toggle').checked;
+      const baseQs = getQuestionsForMode(state.mode);
+      state.questions = state.shuffle ? shuffleArray(baseQs) : baseQs;
+      state.responses = {};
+      state.reviewMarks = {};
+      state.currentIdx = 0;
+      state.paletteFilter = 'all';
+      state.reviewFilter = 'all';
+      state.totalSeconds = getDurationForMode(state.mode);
+      state.remainingSeconds = state.totalSeconds;
+      state.startTimeMs = Date.now();
+      state.submitted = false;
+
+      // Hide chapter filter in palette if single-chapter test
+      $('palette-filter-row').style.display = state.mode === 'all' ? 'flex' : 'none';
+
+      $('start-view').classList.add('hidden');
+      $('result-view').classList.add('hidden');
+      $('exam-view').classList.remove('hidden');
+
+      $('header-student-info').textContent = `${state.student.name} (मो.: ${state.student.mobile})`;
+
+      startTimer();
+      renderQuestion();
+      renderPalette();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // =========================================================================
+    // TIMER
+    // =========================================================================
+    function startTimer() {
+      clearInterval(state.timerInterval);
+      const timerBox = $('timer-box');
+      if (!state.timerEnabled) {
+        $('timer-display').textContent = 'अभ्यास मोड';
+        timerBox.className = 'flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 border border-slate-200 text-slate-700 font-semibold text-xs sm:text-sm';
+        return;
+      }
+      updateTimerDisplay();
+      state.timerInterval = setInterval(() => {
+        if (state.submitted) {
+          clearInterval(state.timerInterval);
+          return;
+        }
+        state.remainingSeconds -= 1;
+        updateTimerDisplay();
+        if (state.remainingSeconds <= 0) {
+          clearInterval(state.timerInterval);
+          showToast('समय समाप्त! आपकी परीक्षा स्वतः जमा हो रही है।');
+          submitExam();
+        }
+      }, 1000);
+    }
+
+    function updateTimerDisplay() {
+      $('timer-display').textContent = formatTime(state.remainingSeconds);
+      const box = $('timer-box');
+      if (state.remainingSeconds <= 120) {
+        box.className = 'timer-urgent flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-rose-100 border border-rose-300 text-rose-800 font-mono font-bold text-sm sm:text-base';
+      } else if (state.remainingSeconds <= 600) {
+        box.className = 'flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-100 border border-amber-300 text-amber-900 font-mono font-bold text-sm sm:text-base';
+      } else {
+        box.className = 'flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 border border-slate-200 text-slate-800 font-mono font-bold text-sm sm:text-base';
+      }
+    }
+
+    // =========================================================================
+    // QUESTION & PALETTE RENDERING
+    // =========================================================================
+    function getCounts() {
+      let answered = 0;
+      let review = 0;
+      state.questions.forEach(q => {
+        if (state.responses[q.id] !== undefined) answered++;
+        if (state.reviewMarks[q.id]) review++;
+      });
+      return {
+        answered,
+        unanswered: state.questions.length - answered,
+        review
+      };
+    }
+
+    function renderQuestion() {
+      const q = state.questions[state.currentIdx];
+      if (!q) return;
+
+      const total = state.questions.length;
+      $('q-number-badge').textContent = `प्रश्न ${state.currentIdx + 1} / ${total}`;
+      const chBadge = $('q-chapter-badge');
+      chBadge.textContent = CHAPTER_LABELS[q.chapter];
+      chBadge.className = `px-2.5 py-0.5 rounded-lg text-xs font-semibold ${CHAPTER_COLORS[q.chapter].badge}`;
+
+      const isMarked = !!state.reviewMarks[q.id];
+      $('q-review-indicator').classList.toggle('hidden', !isMarked);
+      $('mark-review-btn').textContent = isMarked ? 'चिह्न हटाएं' : 'पुनर्विचार हेतु चिह्नित';
+
+      $('q-text').innerHTML = q.q;
+
+      const selectedOpt = state.responses[q.id];
+      const container = $('options-container');
+      container.innerHTML = '';
+
+      q.options.forEach((optText, idx) => {
+        const isSelected = selectedOpt === idx;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = `option-card w-full text-left flex items-center gap-3.5 p-3.5 sm:p-4 rounded-xl border-2 cursor-pointer ${
+          isSelected
+            ? 'selected-opt border-indigo-600 bg-indigo-50 text-indigo-950'
+            : 'border-slate-200 bg-white text-slate-800'
+        }`;
+        btn.innerHTML = `
+          <span class="w-8 h-8 rounded-lg flex items-center justify-center font-bold text-sm shrink-0 ${
+            isSelected ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-600'
+          }">${OPTION_KEYS[idx]}</span>
+          <span class="chem-formula text-sm sm:text-base font-medium leading-snug">${optText}</span>
+        `;
+        btn.addEventListener('click', () => selectOption(q.id, idx));
+        container.appendChild(btn);
+      });
+
+      // Nav buttons state
+      $('prev-btn').disabled = state.currentIdx === 0;
+      $('next-btn').textContent = state.currentIdx === total - 1 ? 'जमा करने जाएं →' : 'अगला →';
+
+      // Progress bar & header count
+      const counts = getCounts();
+      $('header-progress-text').textContent = `${counts.answered} / ${total} हल किए गए`;
+      $('progress-bar-fill').style.width = `${Math.round((counts.answered / total) * 100)}%`;
+    }
+
+    function selectOption(qId, optIdx) {
+      state.responses[qId] = optIdx;
+      renderQuestion();
+      renderPalette();
+    }
+
+    function buildPaletteButtons(targetEl) {
+      targetEl.innerHTML = '';
+      state.questions.forEach((q, idx) => {
+        if (state.paletteFilter !== 'all' && q.chapter !== state.paletteFilter) return;
+
+        const isAnswered = state.responses[q.id] !== undefined;
+        const isReview = !!state.reviewMarks[q.id];
+        const isCurrent = idx === state.currentIdx;
+
+        let colorCls = 'bg-slate-100 text-slate-700 border border-slate-200 hover:bg-slate-200';
+        if (isReview && isAnswered) {
+          colorCls = 'bg-purple-600 text-white border border-emerald-400';
+        } else if (isReview) {
+          colorCls = 'bg-purple-600 text-white border border-purple-700';
+        } else if (isAnswered) {
+          colorCls = 'bg-emerald-500 text-white border border-emerald-600';
+        }
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = `palette-btn h-10 rounded-xl text-sm font-semibold flex items-center justify-center ${colorCls} ${isCurrent ? 'current-q-ring' : ''}`;
+        btn.textContent = idx + 1;
+        btn.title = `${CHAPTER_LABELS[q.chapter]} - प्रश्न ${idx + 1}`;
+        btn.addEventListener('click', () => {
+          state.currentIdx = idx;
+          renderQuestion();
+          renderPalette();
+          $('mobile-palette-backdrop').classList.add('hidden');
+        });
+        targetEl.appendChild(btn);
+      });
+    }
+
+    function renderPalette() {
+      const counts = getCounts();
+      $('count-answered').textContent = counts.answered;
+      $('count-unanswered').textContent = counts.unanswered;
+      $('count-review').textContent = counts.review;
+      $('m-count-answered').textContent = counts.answered;
+      $('m-count-unanswered').textContent = counts.unanswered;
+      $('m-count-review').textContent = counts.review;
+
+      buildPaletteButtons($('palette-grid'));
+      buildPaletteButtons($('mobile-palette-grid'));
+    }
+
+    // Action Buttons
+    $('prev-btn').addEventListener('click', () => {
+      if (state.currentIdx > 0) {
+        state.currentIdx -= 1;
+        renderQuestion();
+        renderPalette();
+      }
+    });
+
+    $('next-btn').addEventListener('click', () => {
+      if (state.currentIdx < state.questions.length - 1) {
+        state.currentIdx += 1;
+        renderQuestion();
+        renderPalette();
+      } else {
+        openSubmitModal();
+      }
+    });
+
+    $('mark-review-btn').addEventListener('click', () => {
+      const q = state.questions[state.currentIdx];
+      state.reviewMarks[q.id] = !state.reviewMarks[q.id];
+      renderQuestion();
+      renderPalette();
+    });
+
+    $('clear-resp-btn').addEventListener('click', () => {
+      const q = state.questions[state.currentIdx];
+      delete state.responses[q.id];
+      renderQuestion();
+      renderPalette();
+    });
+
+    // Palette chapter filters
+    document.querySelectorAll('.pfilter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.paletteFilter = btn.dataset.pfilter;
+        document.querySelectorAll('.pfilter-btn').forEach(b => {
+          b.className = 'pfilter-btn px-2 py-1 rounded-lg text-[11px] font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200';
+        });
+        btn.className = 'pfilter-btn px-2 py-1 rounded-lg text-[11px] font-semibold bg-indigo-600 text-white';
+        renderPalette();
+      });
+    });
+
+    // Mobile palette drawer controls
+    $('mobile-palette-btn').addEventListener('click', () => {
+      $('mobile-palette-backdrop').classList.remove('hidden');
+    });
+    $('mobile-drawer-close').addEventListener('click', () => {
+      $('mobile-palette-backdrop').classList.add('hidden');
+    });
+    $('mobile-palette-backdrop').addEventListener('click', e => {
+      if (e.target === $('mobile-palette-backdrop')) {
+        $('mobile-palette-backdrop').classList.add('hidden');
+      }
+    });
+
+    // Keyboard shortcuts during exam
+    document.addEventListener('keydown', e => {
+      if ($('exam-view').classList.contains('hidden')) return;
+      if (!$('submit-modal').classList.contains('hidden')) return;
+      const key = e.key.toUpperCase();
+      const q = state.questions[state.currentIdx];
+      if (!q) return;
+
+      if (key === 'A' || key === '1') selectOption(q.id, 0);
+      else if (key === 'B' || key === '2') selectOption(q.id, 1);
+      else if (key === 'C' || key === '3') selectOption(q.id, 2);
+      else if (key === 'D' || key === '4') selectOption(q.id, 3);
+      else if (e.key === 'ArrowRight' && state.currentIdx < state.questions.length - 1) {
+        state.currentIdx++;
+        renderQuestion();
+        renderPalette();
+      } else if (e.key === 'ArrowLeft' && state.currentIdx > 0) {
+        state.currentIdx--;
+        renderQuestion();
+        renderPalette();
+      }
+    });
+
+    // =========================================================================
+    // SUBMIT MODAL & EVALUATION
+    // =========================================================================
+    function openSubmitModal() {
+      const counts = getCounts();
+      $('modal-answered').textContent = counts.answered;
+      $('modal-unanswered').textContent = counts.unanswered;
+      $('modal-review').textContent = counts.review;
+      $('submit-modal').classList.remove('hidden');
+    }
+
+    $('open-submit-btn').addEventListener('click', openSubmitModal);
+    $('cancel-submit-btn').addEventListener('click', () => {
+      $('submit-modal').classList.add('hidden');
+    });
+    $('confirm-submit-btn').addEventListener('click', () => {
+      $('submit-modal').classList.add('hidden');
+      submitExam();
+    });
+
+    function computeResults() {
+      let correct = 0;
+      let incorrect = 0;
+      let skipped = 0;
+
+      const byChapter = {
+        solid: { total: 0, correct: 0 },
+        solution: { total: 0, correct: 0 },
+        electro: { total: 0, correct: 0 }
+      };
+
+      state.questions.forEach(q => {
+        byChapter[q.chapter].total += 1;
+        const resp = state.responses[q.id];
+        if (resp === undefined) {
+          skipped += 1;
+        } else if (resp === q.answer) {
+          correct += 1;
+          byChapter[q.chapter].correct += 1;
+        } else {
+          incorrect += 1;
+        }
+      });
+
+      const total = state.questions.length;
+      const percent = total > 0 ? Math.round((correct / total) * 100) : 0;
+
+      return { correct, incorrect, skipped, total, percent, byChapter };
+    }
+
+    function getDivisionBadge(pct) {
+      if (pct >= 60) return { text: 'प्रथम श्रेणी (First Division)', cls: 'bg-emerald-100 text-emerald-800 border border-emerald-200' };
+      if (pct >= 45) return { text: 'द्वितीय श्रेणी (Second Division)', cls: 'bg-blue-100 text-blue-800 border border-blue-200' };
+      if (pct >= 33) return { text: 'तृतीय श्रेणी (Third Division)', cls: 'bg-amber-100 text-amber-800 border border-amber-200' };
+      return { text: 'पुनः अभ्यास आवश्यक (Needs Improvement)', cls: 'bg-rose-100 text-rose-800 border border-rose-200' };
+    }
+
+    function submitExam() {
+      state.submitted = true;
+      clearInterval(state.timerInterval);
+      state.elapsedSeconds = Math.max(1, Math.round((Date.now() - state.startTimeMs) / 1000));
+
+      const res = computeResults();
+      const div = getDivisionBadge(res.percent);
+
+      $('res-student-name').textContent = state.student.name;
+      const secText = state.student.section ? ` • ${state.student.section}` : '';
+      $('res-student-meta').textContent = `मोबाइल नंबर: ${state.student.mobile}${secText}`;
+      $('res-date').textContent = new Date().toLocaleDateString('hi-IN', {
+        day: 'numeric', month: 'long', year: 'numeric'
+      });
+
+      const badge = $('res-division-badge');
+      badge.textContent = div.text;
+      badge.className = `px-3 py-1 rounded-full text-xs font-bold ${div.cls}`;
+
+      $('res-score').textContent = `${res.correct}/${res.total}`;
+      $('res-percent').textContent = `${res.percent}%`;
+      $('res-correct').textContent = res.correct;
+      $('res-incorrect').textContent = res.incorrect;
+      $('res-skipped').textContent = res.skipped;
+      $('res-time-taken').textContent = formatTime(state.elapsedSeconds);
+
+      // Chapter Breakdown
+      const chBox = $('chapter-breakdown');
+      chBox.innerHTML = '';
+      ['solid', 'solution', 'electro'].forEach(chKey => {
+        const info = res.byChapter[chKey];
+        if (info.total === 0) return;
+        const pct = Math.round((info.correct / info.total) * 100);
+        const row = document.createElement('div');
+        row.innerHTML = `
+          <div class="flex items-center justify-between text-sm mb-1.5">
+            <span class="font-bold text-slate-800">${CHAPTER_LABELS[chKey]}</span>
+            <span class="font-semibold text-slate-600">${info.correct} / ${info.total} (${pct}%)</span>
+          </div>
+          <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden">
+            <div class="h-full rounded-full transition-all duration-500 ${CHAPTER_COLORS[chKey].bar}" style="width: ${pct}%;"></div>
+          </div>
+        `;
+        chBox.appendChild(row);
+      });
+
+      state.reviewFilter = 'all';
+      renderReviewList();
+
+      $('exam-view').classList.add('hidden');
+      $('result-view').classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function renderReviewList() {
+      const list = $('review-list');
+      list.innerHTML = '';
+
+      let shown = 0;
+      state.questions.forEach((q, idx) => {
+        const resp = state.responses[q.id];
+        const status = resp === undefined ? 'skipped' : (resp === q.answer ? 'correct' : 'incorrect');
+        if (state.reviewFilter !== 'all' && state.reviewFilter !== status) return;
+        shown++;
+
+        const statusBadge = status === 'correct'
+          ? '<span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800">✓ सही (+1)</span>'
+          : status === 'incorrect'
+            ? '<span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-rose-100 text-rose-800">✕ गलत (0)</span>'
+            : '<span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-slate-200 text-slate-700">छोड़ा गया</span>';
+
+        const cardBorder = status === 'correct'
+          ? 'border-emerald-200 bg-emerald-50/20'
+          : status === 'incorrect'
+            ? 'border-rose-200 bg-rose-50/20'
+            : 'border-slate-200 bg-white';
+
+        const userOptHtml = resp !== undefined
+          ? `<span class="chem-formula font-semibold ${status === 'correct' ? 'text-emerald-700' : 'text-rose-700'}">(${OPTION_KEYS[resp]}) ${q.options[resp]}</span>`
+          : `<span class="text-slate-500 italic">कोई उत्तर नहीं चुना गया</span>`;
+
+        const card = document.createElement('div');
+        card.className = `rounded-xl border p-4 ${cardBorder}`;
+        card.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <div class="flex items-center gap-2">
+              <span class="text-xs font-bold text-slate-500">प्रश्न ${idx + 1}</span>
+              <span class="px-2 py-0.5 rounded text-[11px] font-semibold ${CHAPTER_COLORS[q.chapter].badge}">${CHAPTER_LABELS[q.chapter]}</span>
+            </div>
+            ${statusBadge}
+          </div>
+          <p class="chem-formula text-sm sm:text-base font-bold text-slate-900 mb-3">${q.q}</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-sm mb-3">
+            <div class="bg-white border border-slate-200 rounded-lg px-3 py-2">
+              <span class="text-slate-500 block text-[11px] font-semibold mb-0.5">आपका उत्तर:</span>
+              ${userOptHtml}
+            </div>
+            <div class="bg-emerald-50/60 border border-emerald-200 rounded-lg px-3 py-2">
+              <span class="text-emerald-700 block text-[11px] font-semibold mb-0.5">सही उत्तर:</span>
+              <span class="chem-formula font-semibold text-emerald-900">(${OPTION_KEYS[q.answer]}) ${q.options[q.answer]}</span>
+            </div>
+          </div>
+          <div class="text-xs sm:text-sm text-slate-700 bg-slate-50 border border-slate-200/80 rounded-lg px-3 py-2 leading-relaxed">
+            <strong class="text-indigo-700">व्याख्या:</strong> <span class="chem-formula">${q.exp}</span>
+          </div>
+        `;
+        list.appendChild(card);
+      });
+
+      if (shown === 0) {
+        list.innerHTML = '<div class="text-center py-8 text-sm text-slate-500">इस श्रेणी में कोई प्रश्न उपलब्ध नहीं है।</div>';
+      }
+    }
+
+    // Review filters
+    document.querySelectorAll('.rfilter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.reviewFilter = btn.dataset.rfilter;
+        document.querySelectorAll('.rfilter-btn').forEach(b => {
+          b.className = 'rfilter-btn px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200';
+        });
+        btn.className = 'rfilter-btn px-3 py-1 rounded-lg text-xs font-semibold bg-indigo-600 text-white';
+        renderReviewList();
+      });
+    });
+
+    // =========================================================================
+    // TEACHER EXPORT ACTIONS (Copy Summary, Download CSV, Print, Retake)
+    // =========================================================================
+    function copyTextFallback(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('परिणाम कॉपी हो गया! अब आप इसे शिक्षक को भेज सकते हैं।');
+      } catch (err) {
+        showToast('कॉपी करने में समस्या आई।');
+      }
+      document.body.removeChild(ta);
+    }
+
+    $('copy-result-btn').addEventListener('click', () => {
+      const res = computeResults();
+      const lines = [
+        '📊 BABA COACHING BY RAKESH SIR — कक्षा 12 रसायन विज्ञान परिणाम',
+        `नाम: ${state.student.name}`,
+        `मोबाइल नंबर: ${state.student.mobile}`,
+        state.student.section ? `वर्ग/बैच: ${state.student.section}` : null,
+        `प्राप्तांक: ${res.correct} / ${res.total} (${res.percent}%)`,
+        `सही: ${res.correct} | गलत: ${res.incorrect} | छोड़े गए: ${res.skipped}`,
+        `समय: ${formatTime(state.elapsedSeconds)}`,
+        'अध्याय-वार अंक:',
+        res.byChapter.solid.total ? `• ठोस अवस्था: ${res.byChapter.solid.correct}/${res.byChapter.solid.total}` : null,
+        res.byChapter.solution.total ? `• विलयन: ${res.byChapter.solution.correct}/${res.byChapter.solution.total}` : null,
+        res.byChapter.electro.total ? `• वैद्युत रसायन: ${res.byChapter.electro.correct}/${res.byChapter.electro.total}` : null,
+        `दिनांक: ${new Date().toLocaleDateString('hi-IN')}`
+      ].filter(Boolean);
+      const summary = lines.join('\n');
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(summary)
+          .then(() => showToast('परिणाम कॉपी हो गया! अब आप इसे शिक्षक को भेज सकते हैं।'))
+          .catch(() => copyTextFallback(summary));
+      } else {
+        copyTextFallback(summary);
+      }
+    });
+
+    function stripHtml(html) {
+      const d = document.createElement('div');
+      d.innerHTML = html;
+      return (d.textContent || d.innerText || '').replace(/"/g, '""');
+    }
+
+    $('download-csv-btn').addEventListener('click', () => {
+      const res = computeResults();
+      const rows = [
+        ['छात्र का नाम', 'मोबाइल नंबर', 'सेक्शन', 'कुल अंक', 'प्रतिशत', 'लिया गया समय'],
+        [state.student.name, state.student.mobile, state.student.section || '-', `${res.correct}/${res.total}`, `${res.percent}%`, formatTime(state.elapsedSeconds)],
+        [],
+        ['क्र.', 'अध्याय', 'प्रश्न', 'छात्र का उत्तर', 'सही उत्तर', 'स्थिति']
+      ];
+
+      state.questions.forEach((q, idx) => {
+        const resp = state.responses[q.id];
+        const status = resp === undefined ? 'छोड़ा गया' : (resp === q.answer ? 'सही' : 'गलत');
+        rows.push([
+          idx + 1,
+          CHAPTER_LABELS[q.chapter],
+          stripHtml(q.q),
+          resp !== undefined ? `(${OPTION_KEYS[resp]}) ${stripHtml(q.options[resp])}` : '—',
+          `(${OPTION_KEYS[q.answer]}) ${stripHtml(q.options[q.answer])}`,
+          status
+        ]);
+      });
+
+      const csvContent = '\uFEFF' + rows.map(r => r.map(v => `"${String(v).replace(/"/g, '""')}"`).join(',')).join('\n');
+      const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      const safeMobile = state.student.mobile.replace(/[^0-9]/g, '') || 'student';
+      a.download = `BABA_COACHING_Class12_Chemistry_Result_${safeMobile}.csv`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('CSV रिपोर्ट डाउनलोड हो रही है।');
+    });
+
+    $('print-result-btn').addEventListener('click', () => {
+      window.print();
+    });
+
+    $('retake-top-btn').addEventListener('click', () => {
+      clearInterval(state.timerInterval);
+      state.submitted = false;
+      $('result-view').classList.add('hidden');
+      $('exam-view').classList.add('hidden');
+      $('start-view').classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Init
+    updateStartPreview();
+  </script>
+</body>
+</html>
